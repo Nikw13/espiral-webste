@@ -1,0 +1,12 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Agrega aquí los modelos del dominio de Espiral:
+// User, Student, Course, Enrollment, Module, Lesson, etc.
+// Define relaciones y restricciones antes de ejecutar la primera migración.
